@@ -7,9 +7,9 @@ metadata:
   - resources-finalizer.argocd.argoproj.io
 spec:
   destination:
-    namespace: default
-    server: https://kubernetes.default.svc.cluster.local
-  project: dev-cluster
+    namespace: dev
+    server: https://kubernetes.default.svc
+  project: default
   source:
     path: dev
     repoURL: https://github.com/Haevnen/argocd-app-config.git
