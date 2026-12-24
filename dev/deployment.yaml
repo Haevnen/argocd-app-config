@@ -16,7 +16,7 @@ spec:
         app: webapp
     spec:
       containers:
-      - image: haevnen/gitops-demo:1.0.0
+      - image: haevnen/gitops-demo:2.0.0
         name: gitops-demo
         resources:
           limits:

@@ -37,3 +37,13 @@ kubectl port-forward service/webapp-svc 8080:8080
 ```
 
 Open [http://localhost:8080](http://localhost:8080).
+
+## Result
+
+### 1. Bring up ArgoCD
+
+![alt text](images/dev-deploy.png)
+
+![alt text](images/dev-deploy-app.png)
+
+### 2. Upgrade application
