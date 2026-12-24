@@ -18,7 +18,7 @@ docker build --build-arg DEMO_VERSION=1.1.0 -t haevnen/gitops-demo:1.1.0 .
 docker push haevnen/gitops-demo:1.1.0
 ```
 
-Then update the image tag in `deployment.yaml`:
+Then update the image tag in `dev/deployment.yaml`:
 
 ```yaml
 image: haevnen/gitops-demo:1.1.0
