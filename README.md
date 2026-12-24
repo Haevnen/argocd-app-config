@@ -47,3 +47,11 @@ Open [http://localhost:8080](http://localhost:8080).
 ![alt text](images/dev-deploy-app.png)
 
 ### 2. Upgrade application
+
+![alt text](images/dev-deploy-v2.png)
+
+![alt text](images/dev-deploy-v2-app.png)
+
+### 3. Manual update replicas number in remote and ArgoCD auto prune un-matching resource
+
+![alt text](images/auto-remove.png)
