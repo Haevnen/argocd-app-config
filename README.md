@@ -10,7 +10,7 @@ Argo CD can track this repository and apply the manifests when they change.
 
 ## Demo an image update
 
-Build and push a new version of the app image from the `[argocd-app](https://github.com/Haevnen/argocd-app)` repository:
+Build and push a new version of the app image from the [argocd-app](https://github.com/Haevnen/argocd-app) repository:
 
 ```sh
 cd ../argocd-app
