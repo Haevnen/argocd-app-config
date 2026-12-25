@@ -55,3 +55,11 @@ Open [http://localhost:8080](http://localhost:8080).
 ### 3. Manual update replicas number in remote and ArgoCD auto prune un-matching resource
 
 ![alt text](images/auto-remove.png)
+
+### 4. Add configMap and printenv every 3 seconds
+
+![alt text](images/add-configmap.png)
+
+![alt text](images/printenv.png)
+
+### 5. Update ConfigMap and check if it's reflected in pod
