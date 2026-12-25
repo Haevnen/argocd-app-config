@@ -1,0 +1,7 @@
+apiVersion: v1
+data:
+  ENV: dev
+  LOG_LEVEL: debug
+kind: ConfigMap
+metadata:
+  name: app-env

@@ -27,4 +27,11 @@ spec:
             cpu: "100m"
         ports:
           - containerPort: 80
+        envFrom:
+          - configMapRef:
+              name: app-env
+        command:
+          - sh
+          - -c
+          - "while true; do printenv; sleep 3; done;"
 status: {}
