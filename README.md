@@ -63,3 +63,9 @@ Open [http://localhost:8080](http://localhost:8080).
 ![alt text](images/printenv.png)
 
 ### 5. Update ConfigMap and check if it's reflected in pod
+
+- It still showed the old value
+![alt text](images/printenv.png)
+
+- After restart the deployment. The values were up-to-dated
+![alt text](images/image-1.png)
